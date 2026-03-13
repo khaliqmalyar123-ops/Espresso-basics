@@ -1,0 +1,49 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/mohammadkhaliq/Epresso-basics/server/wwwroot/contact.html",
+      "PackagePath": "staticwebassets/contact.html"
+    },
+    {
+      "Id": "/Users/mohammadkhaliq/Epresso-basics/server/wwwroot/css/styles.css",
+      "PackagePath": "staticwebassets/css/styles.css"
+    },
+    {
+      "Id": "/Users/mohammadkhaliq/Epresso-basics/server/wwwroot/equipment.html",
+      "PackagePath": "staticwebassets/equipment.html"
+    },
+    {
+      "Id": "/Users/mohammadkhaliq/Epresso-basics/server/wwwroot/index.html",
+      "PackagePath": "staticwebassets/index.html"
+    },
+    {
+      "Id": "/Users/mohammadkhaliq/Epresso-basics/server/wwwroot/js/script.js",
+      "PackagePath": "staticwebassets/js/script.js"
+    },
+    {
+      "Id": "/Users/mohammadkhaliq/Epresso-basics/server/wwwroot/recipe.html",
+      "PackagePath": "staticwebassets/recipe.html"
+    },
+    {
+      "Id": "/Users/mohammadkhaliq/Epresso-basics/server/wwwroot/troubleshooting.html",
+      "PackagePath": "staticwebassets/troubleshooting.html"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.server.props",
+      "PackagePath": "build\\server.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.server.props",
+      "PackagePath": "buildMultiTargeting\\server.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.server.props",
+      "PackagePath": "buildTransitive\\server.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.server.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
