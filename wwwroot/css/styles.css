@@ -1,36 +1,118 @@
-body{
-font-family:Arial;
+*{
 margin:0;
-background:#f5f2ee;
+padding:0;
+box-sizing:border-box;
 }
+
+body{
+font-family:system-ui;
+background:#f4f1ee;
+color:#222;
+}
+
+
+/* NAVBAR */
 
 header{
-background:#5b3a29;
+background:#3b2a23;
 color:white;
-padding:15px;
 }
 
-nav ul{
+.navbar{
+max-width:1100px;
+margin:auto;
 display:flex;
-gap:15px;
-list-style:none;
-padding:0;
+justify-content:space-between;
+align-items:center;
+padding:20px;
+}
+
+.logo{
+font-size:20px;
+font-weight:bold;
 }
 
 nav a{
 color:white;
 text-decoration:none;
+margin-left:20px;
 }
 
-main{
-max-width:800px;
-margin:auto;
-padding:20px;
-}
 
-.button{
-background:#5b3a29;
+/* HERO */
+
+.hero{
+
+height:70vh;
+
+background:linear-gradient(
+rgba(0,0,0,0.5),
+rgba(0,0,0,0.5)
+),
+url("https://images.unsplash.com/photo-1509042239860-f550ce710b93");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+text-align:center;
 color:white;
-padding:10px;
+
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:25px;
+}
+
+.hero-button{
+
+background:#c68b59;
+padding:14px 28px;
+border-radius:6px;
+color:white;
 text-decoration:none;
+font-weight:600;
+
+}
+
+
+/* FEATURES */
+
+.features{
+
+max-width:1000px;
+margin:60px auto;
+display:flex;
+gap:30px;
+padding:20px;
+
+}
+
+.feature{
+
+background:white;
+padding:30px;
+border-radius:8px;
+box-shadow:0 10px 20px rgba(0,0,0,0.08);
+flex:1;
+text-align:center;
+
+}
+
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:40px;
+color:#666;
 }

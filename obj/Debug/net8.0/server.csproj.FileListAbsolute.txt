@@ -24,3 +24,4 @@
 /Users/mohammadkhaliq/Epresso-basics/server/obj/Debug/net8.0/server.genruntimeconfig.cache
 /Users/mohammadkhaliq/Epresso-basics/server/obj/Debug/net8.0/ref/server.dll
 /Users/mohammadkhaliq/Epresso-basics/server/bin/Debug/net8.0/server.staticwebassets.runtime.json
+/Users/mohammadkhaliq/Epresso-basics/server/obj/Debug/net8.0/server.sourcelink.json
