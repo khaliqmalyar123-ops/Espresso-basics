@@ -1,5 +1,6 @@
 /Users/mohammadkhaliq/Epresso-basics/server/bin/Debug/net8.0/appsettings.Development.json
 /Users/mohammadkhaliq/Epresso-basics/server/bin/Debug/net8.0/appsettings.json
+/Users/mohammadkhaliq/Epresso-basics/server/bin/Debug/net8.0/server.staticwebassets.runtime.json
 /Users/mohammadkhaliq/Epresso-basics/server/bin/Debug/net8.0/server
 /Users/mohammadkhaliq/Epresso-basics/server/bin/Debug/net8.0/server.deps.json
 /Users/mohammadkhaliq/Epresso-basics/server/bin/Debug/net8.0/server.runtimeconfig.json
@@ -10,6 +11,7 @@
 /Users/mohammadkhaliq/Epresso-basics/server/obj/Debug/net8.0/server.AssemblyInfo.cs
 /Users/mohammadkhaliq/Epresso-basics/server/obj/Debug/net8.0/server.csproj.CoreCompileInputs.cache
 /Users/mohammadkhaliq/Epresso-basics/server/obj/Debug/net8.0/server.MvcApplicationPartsAssemblyInfo.cache
+/Users/mohammadkhaliq/Epresso-basics/server/obj/Debug/net8.0/server.sourcelink.json
 /Users/mohammadkhaliq/Epresso-basics/server/obj/Debug/net8.0/staticwebassets.build.json
 /Users/mohammadkhaliq/Epresso-basics/server/obj/Debug/net8.0/staticwebassets.development.json
 /Users/mohammadkhaliq/Epresso-basics/server/obj/Debug/net8.0/staticwebassets/msbuild.server.Microsoft.AspNetCore.StaticWebAssets.props
@@ -23,5 +25,3 @@
 /Users/mohammadkhaliq/Epresso-basics/server/obj/Debug/net8.0/server.pdb
 /Users/mohammadkhaliq/Epresso-basics/server/obj/Debug/net8.0/server.genruntimeconfig.cache
 /Users/mohammadkhaliq/Epresso-basics/server/obj/Debug/net8.0/ref/server.dll
-/Users/mohammadkhaliq/Epresso-basics/server/bin/Debug/net8.0/server.staticwebassets.runtime.json
-/Users/mohammadkhaliq/Epresso-basics/server/obj/Debug/net8.0/server.sourcelink.json
